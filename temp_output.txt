@@ -1,0 +1,208 @@
+Instruction: To whom did the Virgin Mary allegedly appear in 1858 in Lourdes France?
+Output: Step 1: Understand the question  
+The question asks about the individual to whom the Virgin Mary allegedly appeared in 1858 in Lourdes, France.
+
+Step 2: Use relevant information from context  
+The context states that the Virgin Mary reputedly appeared to Saint Bernadette Soubirous in 1858 at Lourdes, France.
+
+Step 3: Explain clearly  
+Based on the provided context, the individual to whom the Virgin Mary allegedly appeared in 1858 in Lourdes, France, is Saint Bernadette Soubirous.
+
+Final Answer: Saint Bernadette Soubirous
+
+Instruction: What is in front of the Notre Dame Main Building?
+Output: Step 1: Understand the question  
+The question asks for what is located in front of the Notre Dame Main Building.
+
+Step 2: Use relevant information from context  
+According to the context, immediately in front of the Main Building is a copper statue of Christ.
+
+Step 3: Explain clearly  
+The context specifies that the statue is positioned directly facing the Main Building.
+
+Final Answer: a copper statue of Christ
+
+Instruction: The Basilica of the Sacred heart at Notre Dame is beside to which structure?
+Output: Step 1: Understand the question  
+The question asks about the structure that is located beside the Basilica of the Sacred Heart at Notre Dame.  
+
+Step 2: Use relevant information from context  
+According to the context, the Basilica of the Sacred Heart is located next to the Main Building.  
+
+Step 3: Explain clearly  
+Therefore, the structure beside the Basilica of the Sacred Heart is the Main Building.  
+
+Final Answer: the Main Building
+
+Instruction: What is the Grotto at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks for the nature of the Grotto at Notre Dame.
+
+Step 2: Use relevant information from context  
+The context describes the Grotto as a Marian place of prayer and reflection.
+
+Step 3: Explain clearly  
+The Grotto at Notre Dame is a Marian place of prayer and reflection.
+
+Final Answer: a Marian place of prayer and reflection
+
+Instruction: What sits on top of the Main Building at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks what is located atop the Main Building at Notre Dame.
+
+Step 2: Use relevant information from context  
+According to the context, atop the Main Building's gold dome is a golden statue of the Virgin Mary.
+
+Step 3: Explain clearly  
+The information directly indicates that the statue on top of the Main Building is of the Virgin Mary and is described as being golden.
+
+Final Answer: a golden statue of the Virgin Mary
+
+Instruction: When did the Scholastic Magazine of Notre dame begin publishing?
+Output: Step 1: Understand the question  
+The question asks for the starting date of the Scholastic magazine's publication at Notre Dame.
+
+Step 2: Use relevant information from context  
+The context states that the Scholastic magazine began as a one-page journal in September 1876.
+
+Step 3: Explain clearly  
+The answer is derived directly from the information provided in the context.
+
+Final Answer:
+September 1876
+
+Instruction: How often is Notre Dame's the Juggler published?
+Output: Step 1: Understand the question  
+The question asks how often Notre Dame's magazine The Juggler is published.  
+
+Step 2: Use relevant information from context  
+The context states that The Juggler is released twice a year.  
+
+Step 3: Explain clearly  
+The frequency of publication for The Juggler is specified in the context.  
+
+Final Answer:
+twice a year
+
+Instruction: What is the daily student paper at Notre Dame called?
+Output: Step 1: Understand the question  
+The question asks for the name of the daily student paper at Notre Dame.  
+
+Step 2: Use relevant information from context  
+According to the context, The Observer is published daily and mainly reports university and other news.  
+
+Step 3: Explain clearly  
+Therefore, The Observer is the name of the daily student paper at Notre Dame.  
+
+Final Answer: The Observer
+
+Instruction: How many student news papers are found at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks for the number of student newspapers at Notre Dame.  
+
+Step 2: Use relevant information from context  
+The context states that Notre Dame has nine student-run outlets, which include three newspapers.  
+
+Step 3: Explain clearly  
+The three newspapers at Notre Dame are The Observer, Common Sense, and Irish Rover.  
+
+Final Answer:  
+three
+
+Instruction: In what year did the student paper Common Sense begin publication at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks for the year when the student paper Common Sense began publication at Notre Dame.
+
+Step 2: Use relevant information from context  
+According to the context, Common Sense was published in 1987 when some students believed that The Observer began to show a conservative bias.
+
+Step 3: Explain clearly  
+The information specifies that the publication of Common Sense occurred in 1987.
+
+Final Answer: 1987
+
+Instruction: Where is the headquarters of the Congregation of the Holy Cross?
+Output: Step 1: Understand the question  
+The question asks for the location of the headquarters of the Congregation of the Holy Cross.
+
+Step 2: Use relevant information from context  
+The context states that the official headquarters of the Congregation of Holy Cross are in Rome.
+
+Step 3: Explain clearly  
+The headquarters of the Congregation of the Holy Cross are located in Rome.
+
+Final Answer: Rome
+
+Instruction: What is the primary seminary of the Congregation of the Holy Cross?
+Output: Step 1: Understand the question  
+The question asks for the primary seminary of the Congregation of the Holy Cross.
+
+Step 2: Use relevant information from context  
+The context states that "Its main seminary, Moreau Seminary, is located on the campus across St. Joseph lake from the Main Building."
+
+Step 3: Explain clearly  
+The primary seminary of the Congregation of the Holy Cross is Moreau Seminary.
+
+Final Answer: Moreau Seminary
+
+Instruction: What is the oldest structure at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks for the oldest structure at Notre Dame.
+
+Step 2: Use relevant information from context  
+According to the context, Old College is identified as the oldest building on campus.
+
+Step 3: Explain clearly  
+Old College is the oldest structure at Notre Dame.
+
+Final Answer: Old College
+
+Instruction: What individuals live at Fatima House at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks about the individuals who reside at Fatima House at Notre Dame.  
+
+Step 2: Use relevant information from context  
+According to the context, Fatima House is a former retreat center where retired priests and brothers reside.  
+
+Step 3: Explain clearly  
+The individuals who live at Fatima House at Notre Dame are retired priests and brothers.  
+
+Final Answer: Retired priests and brothers
+
+Instruction: Which prize did Frederick Buechner create?
+Output: Step 1: Understand the question  
+The question asks about the prize that Frederick Buechner created.
+
+Step 2: Use relevant information from context  
+The context states that Moreau Seminary created a Buechner Prize for Preaching.
+
+Step 3: Explain clearly  
+Frederick Buechner is associated with the Buechner Prize for Preaching, which was created by Moreau Seminary.
+
+Final Answer: Buechner Prize for Preaching
+
+Instruction: How many BS level degrees are offered in the College of Engineering at Notre Dame?
+Output: Step 1: Understand the question  
+The question asks for the number of Bachelor of Science (B.S.) degrees offered in the College of Engineering at Notre Dame.
+
+Step 2: Use relevant information from context  
+The context states that the College of Engineering includes five departments of study and offers eight B.S. degrees.
+
+Step 3: Explain clearly  
+Based on the information provided, the College of Engineering offers eight B.S. degrees.
+
+Final Answer: eight
+
+Instruction: In what year was the College of Engineering at Notre Dame formed?
+Output: Step 1: Understand the question  
+The question asks for the year the College of Engineering at Notre Dame was formed.  
+
+Step 2: Use relevant information from context  
+The context states that the College of Engineering was established in 1920.  
+
+Step 3: Explain clearly  
+Based on the information provided, the College of Engineering at Notre Dame was formed in 1920.  
+
+Final Answer:
+1920
+
